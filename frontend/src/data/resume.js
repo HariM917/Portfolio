@@ -46,6 +46,20 @@ export const educationData = [
 
 export const experienceData = [
   {
+    role: 'Google Student Ambassador',
+    company: 'Google Student Ambassador Program',
+    duration: 'Nov 2026 – Present',
+    location: 'Vel Tech High Tech Dr. Rangarajan Dr. Sakunthala Engineering College, Chennai, Tamil Nadu, India',
+    description: 'Selected for the Google Student Ambassador Program – Semester 2, 2026. Participating in a student leadership initiative focused on building awareness of Google\'s AI products and technologies, exploring their practical applications, and encouraging technology learning within the campus community.',
+    skills: [
+      'Student Leadership',
+      'Community Engagement',
+      'Google AI Technologies',
+      'Communication',
+      'Technology Advocacy'
+    ]
+  },
+  {
     role: 'Project Developer',
     company: 'AICTE IDEA LAB - VEL TECH HIGH TECH',
     duration: 'Jul 2026 – Present',
